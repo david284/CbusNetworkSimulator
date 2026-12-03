@@ -277,7 +277,10 @@ module.exports.CANACC4 = class CANACC4 extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0xE4;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -315,7 +318,10 @@ module.exports.CANACC5 = class CANACC5 extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-    // skip 15 to 18
+		this.parameters[15] = 0xE4;
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -491,7 +497,10 @@ module.exports.CANACC4_2 = class CANACC4_2 extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0xE4;
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -549,7 +558,10 @@ module.exports.CANCMD_4d = class CANCMD_4d extends CbusModule{
 		this.parameters[8] = 14;								// Flags
 		this.parameters[9] = 3									// CPU
 		this.parameters[10] = 1									// Interface type - CAN
-		//
+		this.parameters[15] = 0xC4;
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0  								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -581,7 +593,10 @@ module.exports.CANCMD_4f = class CANCMD_4f extends CbusModule{
 		this.parameters[8] = 14;								// Flags
 		this.parameters[9] = 3									// CPU
 		this.parameters[10] = 1									// Interface type - CAN
-		//
+		this.parameters[15] = 0xC4;
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0  								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -884,7 +899,10 @@ module.exports.CANMIO_3a = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x86;
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -924,7 +942,10 @@ module.exports.CANMIO_3c = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x86;
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -964,7 +985,10 @@ module.exports.CANMIO_3d = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x86;
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -1004,7 +1028,10 @@ module.exports.CANMIO_3e = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x26;
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -1045,7 +1072,10 @@ module.exports.CANMIO_4a = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x09;
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								  // Code for CPU manufacturer 
 		this.parameters[20] = 0;								  // Beta version number - 0 if production
 		
@@ -1111,7 +1141,10 @@ module.exports.CANMIO_4b = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x09;
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								  // Code for CPU manufacturer 
 		this.parameters[20] = 0;								  // Beta version number - 0 if production
 		
@@ -1177,7 +1210,10 @@ module.exports.CANMIO_4c = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x09;
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								  // Code for CPU manufacturer 
 		this.parameters[20] = 0;								  // Beta version number - 0 if production
 		
@@ -1242,7 +1278,10 @@ module.exports.CANMIO_test_adapter = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x26;
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								  // Code for CPU manufacturer 
 		this.parameters[20] = 0;								  // Beta version number - 0 if production
 		
@@ -1297,7 +1336,10 @@ module.exports.CANMIO_UUT = class CANMIO extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x09;
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;    
 		this.parameters[19] = 1;								  // Code for CPU manufacturer 
 		this.parameters[20] = 0;								  // Beta version number - 0 if production
 		
@@ -1406,7 +1448,10 @@ module.exports.CANSOL = class CANSOL extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-    // skip 15 to 18
+		this.parameters[15] = 228;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 26;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -1441,7 +1486,10 @@ module.exports.CANCDU = class CANCDU extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-    // skip 15 to 18
+		this.parameters[15] = 228;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 26;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 2;								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -1475,8 +1523,8 @@ module.exports.CANSCAN = class CANSCAN extends CbusModule{
 		this.parameters[12] = 0;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-		this.parameters[15] = 228;              // 15-18 manufacturers chip ID
-		this.parameters[16] = 26;
+		this.parameters[15] = 0x86;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
 		this.parameters[17] = 0;
 		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
@@ -1515,8 +1563,8 @@ module.exports.CANMIO_SVO = class CANMIO_SVO extends CbusModule{
 		this.parameters[12] = 0;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-		this.parameters[15] = 228;              // 15-18 manufacturers chip ID
-		this.parameters[16] = 26;
+		this.parameters[15] = 0x86;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
 		this.parameters[17] = 0;
 		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
@@ -1555,8 +1603,8 @@ module.exports.CANMIO_INP = class CANMIO_INP extends CbusModule{
 		this.parameters[12] = 0;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-		this.parameters[15] = 228;              // 15-18 manufacturers chip ID
-		this.parameters[16] = 26;
+		this.parameters[15] = 0x86;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
 		this.parameters[17] = 0;
 		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
@@ -1665,7 +1713,10 @@ module.exports.CANCSB_4d = class CANCSB_4d extends CbusModule{
 		this.parameters[8] = 14;								// Flags
 		this.parameters[9] = 3									// CPU
 		this.parameters[10] = 1									// Interface type - CAN
-		//
+		this.parameters[15] = 0xC4;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0  								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -1696,7 +1747,10 @@ module.exports.CANCSB_4f = class CANCSB_4f extends CbusModule{
 		this.parameters[8] = 14;								// Flags
 		this.parameters[9] = 3									// CPU
 		this.parameters[10] = 1									// Interface type - CAN
-		//
+		this.parameters[15] = 0xC4;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0  								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -1758,8 +1812,8 @@ module.exports.CANDISP = class CANDISP extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-		this.parameters[15] = 228;              // 15-18 manufacturers chip ID
-		this.parameters[16] = 26;
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
 		this.parameters[17] = 0;
 		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
@@ -1796,7 +1850,10 @@ module.exports.CANCOMPUTE = class CANCOMPUTE extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 2;								// Beta version number - 0 if production
     //                      
@@ -1865,7 +1922,10 @@ module.exports.CANXIO_46K80_3e = class CANXIO_46K80 extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x00;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -1904,7 +1964,10 @@ module.exports.CANXIO_46K80_4a = class CANXIO_46K80 extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x00;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -1943,7 +2006,10 @@ module.exports.CANXIO_27Q84_4a = class CANXIO_27Q84 extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																// skip 15 to 18
+		this.parameters[15] = 0x03;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -2058,7 +2124,10 @@ module.exports.CANLEVER = class CANLEVER extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -2111,7 +2180,10 @@ module.exports.CANCMDB_4f = class CANCMDB_4f extends CbusModule{
 		this.parameters[8] = 14;								// Flags
 		this.parameters[9] = 3									// CPU
 		this.parameters[10] = 1									// Interface type - CAN
-		//
+		this.parameters[15] = 0xC4;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x1A;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0  								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -2145,7 +2217,10 @@ module.exports.CANARGB_1a = class CANARGB_1a extends CbusModule{
 		this.parameters[8] = Flags.Consumer + Flags.FLiM + Flags.VLCB + Flags.Bootloading;	// Flags
 		this.parameters[9] = 23									// CPU
 		this.parameters[10] = 1									// Interface type - CAN
-		//
+		this.parameters[15] = 0x09;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 0  								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -2178,7 +2253,10 @@ module.exports.CANCDU_U = class CANCDU_U extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-    // skip 15 to 18
+		this.parameters[15] = 0x09;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x99;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 2;								// Beta version number - 0 if production
 		this.parameters[0] = this.parameters.length - 1;		// Number of parameters (not including 0)
@@ -2281,7 +2359,10 @@ module.exports.CANNX = class CANNX extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x0;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x0;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 2;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -2332,7 +2413,10 @@ module.exports.CAN4IN4OUT = class CAN4IN4OUT extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x0;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x0;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 2;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -2419,7 +2503,10 @@ module.exports.CAN4I4O_S = class CAN4I4O_S extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x0;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x0;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 2;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -2461,7 +2548,10 @@ module.exports.CAN1IN1OUT = class CAN1IN1OUT extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x0;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x0;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 2;								// Code for CPU manufacturer 
 		this.parameters[20] = 0;								// Beta version number - 0 if production
 		
@@ -2554,7 +2644,10 @@ module.exports.CANTEST = class CANTEST extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 1;								// Beta version number - 0 if production
 		
@@ -2645,7 +2738,10 @@ module.exports.MMCTEST = class MMCTEST extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 3;								// Beta version number - 0 if production
 		
@@ -2737,7 +2833,10 @@ module.exports.SLOTTEST = class SLOTTEST extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 3;								// Beta version number - 0 if production
 		
@@ -2817,7 +2916,10 @@ module.exports.INDEXTEST = class INDEXTEST extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 3;								// Beta version number - 0 if production
 		
@@ -2863,7 +2965,10 @@ module.exports.VLCBTEST = class VLCBTEST extends CbusModule{
 		this.parameters[12] = 8;
 		this.parameters[13] = 0;
 		this.parameters[14] = 0;
-																            // skip 15 to 18
+		this.parameters[15] = 0x84;              // 15-18 manufacturers chip ID
+		this.parameters[16] = 0x61;
+		this.parameters[17] = 0;
+		this.parameters[18] = 0;
 		this.parameters[19] = 1;								// Code for CPU manufacturer 
 		this.parameters[20] = 5;								// Beta version number - 0 if production
 		
