@@ -1,5 +1,5 @@
 Version 1.4.1
-  Updated physical CPU ID for most modules (params 15 to 18)
+  Updated physical CPU ID for most modules (params 15 to 18) inc reeet commit
 
 version 1.4.0
 Re-jigged order of modules in server.js & amended layout.js.example to match. Amended slottest module
